@@ -29,6 +29,7 @@ src/main/java/com/cinema/
 ├── security/        # CustomUserDetailService, JWTCheckFilter, 로그인·인가 핸들러
 ├── service/         # 도메인별 비즈니스 로직 (Service / ServiceImpl)
 └── util/            # JWTUtil, CustomFileUtil, CustomJWTException
+```
 
 ### 프로젝트에 대한 설명은 PPT로 올립니다.
 [PPT 다운로드 링크](http://naver.me/GkRAcWO4)
