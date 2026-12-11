@@ -3,7 +3,7 @@
 영화 예매, 상영관 안내, 고객센터(공지사항·1:1 문의), 마이페이지, 관리자 운영 기능을 제공하는 **Boutique Cinema** 팀 프로젝트의 **Spring Boot 백엔드 REST API 서버**입니다.
 
 - **개발 기간**: 2024.08 ~ 2024.11 (5인 팀 프로젝트)
-- **Frontend 저장소**: [boutique-cinema-react](https://github.com/jjanggu1234/boutique-cinema-react)
+- **Frontend 저장소**: [boutique-cinema-react](https://github.com/hyobeom00/boutique-cinema-react)
 - **원본 팀 저장소**: [Boutique-Cinema/boutique-cinema-springboot](https://github.com/Boutique-Cinema/boutique-cinema-springboot)
 
 ---
@@ -75,13 +75,13 @@ src/main/java/com/cinema/
 
 ---
 
-## 👨‍💻 본인 담당 및 백엔드 기여 (이효범 / `jjanggu1234`)
+## 👨‍💻 본인 담당 및 백엔드 기여 (이효범 / `hyobeom00`)
 
 - **기획 및 초기 아키텍처 설계**: 요구사항 명세서, ERD/테이블 모델링, 스토리보드, 기본 백엔드 패키지·레포지토리 틀 구축
 - **관리자 회원 관리 API 구현 (`#46`)**: `MemberController`·`AdminMemberListDTO` 기반으로 관리자 회원 전체 목록 페이징 조회(`GET /api/member/list`) 및 이름·ID 조건 검색(`GET /api/member/members`) 구현
 - **공지사항 API 연동 및 정렬 개선 (`#58`)**: 공지사항 조회 API 연동 및 등록일 기준 정렬에서 번호(`nNum`) 기준 내림차순 정렬로 개선해 최신 공지 노출 일관성 확보
 - **JWT 보안 필터 이슈 수정**: Spring Security + `JWTCheckFilter` 적용 과정에서 발생한 공지사항·예매 리스트 경로 누락 및 접근 권한 오류 수정
-- **프론트엔드 풀스택 연동**: React 클라이언트 화면·API 연동 담당 내역은 [boutique-cinema-react](https://github.com/jjanggu1234/boutique-cinema-react) 참고
+- **프론트엔드 풀스택 연동**: React 클라이언트 화면·API 연동 담당 내역은 [boutique-cinema-react](https://github.com/hyobeom00/boutique-cinema-react) 참고
 
 ---
 
